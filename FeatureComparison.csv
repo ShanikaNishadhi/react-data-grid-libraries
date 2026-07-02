@@ -1,0 +1,32 @@
+Feature,LyteNyte Grid,TanStack Table,AG Grid Community,MUI X Community,React Data Grid (Comcast),RevoGrid Community
+In-cell Editing,Yes,Custom,Yes,Yes,Limited,Yes
+Column Ordering,Yes,Yes,Yes,Yes,Yes,Yes
+Column Pinning,Yes,Yes,No,Yes,Yes,Yes
+Column Sizing,Yes,Yes,Yes,Yes,Yes,Yes
+Column Visibility,Yes,Yes,Yes,Yes,Yes,Yes
+Column Filtering,Yes,Yes,Yes,Yes,No,Yes
+Global Filtering,Yes,Yes,No,Yes (Quick Filter),No,No
+Column Faceting,Yes,Yes,No,No,No,No
+Global Faceting,Yes,Yes,No,No,No,No
+Sorting,Yes,Yes,Yes,Yes,Yes,Yes
+Multi-Column Sorting,Yes,Yes,Yes,Yes,Yes,Yes
+Pagination,Yes,Yes,Yes,Yes,No,No
+Virtualization,Yes,Yes,Yes,Yes,Yes,Yes
+Advanced Filtering,Yes,Yes,No,No,No,Yes
+Row Selection,Yes,Yes,Yes,Yes,Yes,Yes
+Row Expansion,Yes,Expanding Sub-Rows,No,No,Yes,Yes
+Grouping,Yes,Yes,No,No,Yes,Yes
+Tree Data,Yes,Expanding Sub-Rows,No,No (Pro only),Yes,Yes
+Column Grouping,Yes,Yes,Yes,Yes,Yes,Yes
+Frozen Columns,Yes,Yes,No,Yes,Yes,Yes
+Row Pinning,Yes,Yes,No,No,Summary Rows,Yes
+Built-in Context Menu,Yes,No,No,No,Yes,No
+Keyboard Navigation,Yes,Custom,Yes,Yes,Yes,Yes
+Accessibility Support,Yes,Yes,Yes,Yes,Yes,Yes
+RTL Support,Yes,No,No,No,Yes,Yes
+Responsive Mode,Yes,No,No,No,No,No
+CSV Export,Yes,Custom,Yes,No,No,Yes
+PDF Export,No,Custom,No,No,No,Yes
+Custom Cell Renderers,Yes,Yes,Yes,Yes,Yes,Yes
+Custom Editors,Yes,Yes,Yes,Yes,Yes,Yes
+AI / MCP Integration,Yes,No,Yes (MCP Server),No,No,Yes
